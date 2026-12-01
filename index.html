@@ -128,6 +128,10 @@ audio{width:100%;margin-top:15px}
 <button class="gift" aria-label="First surprise" onclick="show('memories')"><span>♡</span></button>
 <button class="gift" aria-label="Second surprise" onclick="show('letter')"><span>♡</span></button>
 <button class="gift" aria-label="Third surprise" onclick="show('sorry')"><span>♡</span></button>
+  <button class="gift" aria-label="Open I love you gift"
+        onclick="show('loveheart')">
+  <span class="gift-heart">💗</span>
+</button>
 </div>
 </section>
 
@@ -218,6 +222,47 @@ Forever yours,
 Sasiluuu ❤️. ♡</p>
 </article>
 <button class="back" onclick="show('menu')">← Back to gifts</button>
+  
+<section class="panel hidden" id="loveheart">
+  <h1 class="bubbly">I LOVE YOU, Bubbly ❤️</h1>
+  <p>Every word comes straight from my heart.</p>
+
+  <svg viewBox="0 0 500 470"
+       style="width:100%;max-width:500px;display:block;margin:auto">
+    <defs>
+      <path id="heartPath"
+        d="M250 425 C205 385 55 275 55 155
+        C55 45 190 20 250 125
+        C310 20 445 45 445 155
+        C445 275 295 385 250 425 Z"/>
+    </defs>
+
+    <use href="#heartPath" fill="#fce5ec"
+         stroke="#e7a0b5" stroke-width="3"/>
+
+    <text fill="#c85f78" font-size="21" font-weight="bold">
+      <textPath href="#heartPath">
+        I LOVE YOU • I LOVE YOU • I LOVE YOU •
+        I LOVE YOU • I LOVE YOU • I LOVE YOU •
+      </textPath>
+    </text>
+
+    <text x="250" y="250" text-anchor="middle"
+          fill="#8e334e" font-size="39" font-weight="bold">
+      I LOVE YOU
+    </text>
+    <text x="250" y="290" text-anchor="middle"
+          fill="#8e334e" font-size="19">
+      FOREVER, BUBBLY ♡
+    </text>
+  </svg>
+
+  <h2>With all my love, Sasi ❤️</h2>
+  <button class="back" onclick="show('menu')">
+    ← Back to gifts
+  </button>
+</section>
+
 </section>
 
 <script>
